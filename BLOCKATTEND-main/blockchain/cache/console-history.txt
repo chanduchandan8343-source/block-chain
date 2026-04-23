@@ -1,0 +1,21 @@
+attendance2.address;
+let attendance2 = new ethers.Contract(addr, abi, ethers.provider);
+attendance.address;
+const attendance = new ethers.Contract(addr, abi, ethers.provider);
+const abi = artifact.abi;
+const artifact = await artifacts.readArtifact("contracts/Attendance.sol:Attendance");
+const addr = "0x5FbDB2315678afecb367f032d93F642f64180aa3";
+await artifacts.readArtifact("contracts/Attendance.sol:Attendance")
+await artifacts.getAllFullyQualifiedNames()
+await hre.artifacts.getArtifact("contracts/Attendance.sol:Attendance")
+await hre.artifacts.getAllFullyQualifiedNames()
+Object.keys(Attendance.interface.events || {}).sort()
+Object.keys(Attendance.interface.functions).sort()
+console.log("attached to:", (await ethers.provider.getCode("0x5FbDB2315678afecb367f032d93F642f64180aa3")).length > 2 ? "contract code exists" : "no code found");
+console.log("address:", attendance.address || attendance.target || attendance.deployTransaction?.contractAddress);
+attendance.address;
+const attendance = await Attendance.attach("0x5FbDB2315678afecb367f032d93F642f64180aa3");
+const Attendance = await ethers.getContractFactory("Attendance");
+addr1.address;  // second account
+owner.address; // shows deployer address
+const [owner, addr1, addr2] = await ethers.getSigners();

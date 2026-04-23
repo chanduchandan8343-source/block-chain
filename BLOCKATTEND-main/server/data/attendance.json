@@ -1,0 +1,373 @@
+{
+  "records": [
+    {
+      "teacherEmail": "toc_teacher@college.in",
+      "subject": "",
+      "className": "5A",
+      "studentEmail": "aarav@college.in",
+      "date": "2025-11-14",
+      "present": true
+    },
+    {
+      "teacherEmail": "toc_teacher@college.in",
+      "subject": "",
+      "className": "5A",
+      "studentEmail": "vivaan@college.in",
+      "date": "2025-11-14",
+      "present": true
+    },
+    {
+      "teacherEmail": "toc_teacher@college.in",
+      "subject": "",
+      "className": "5A",
+      "studentEmail": "aarav@college.in",
+      "date": "2025-11-14",
+      "present": true
+    },
+    {
+      "teacherEmail": "toc_teacher@college.in",
+      "subject": "",
+      "className": "5A",
+      "studentEmail": "vivaan@college.in",
+      "date": "2025-11-14",
+      "present": true
+    },
+    {
+      "teacherEmail": "toc_teacher@college.in",
+      "subject": "",
+      "className": "5A",
+      "studentEmail": "aarav@college.in",
+      "date": "2025-11-14",
+      "present": true
+    },
+    {
+      "teacherEmail": "toc_teacher@college.in",
+      "subject": "",
+      "className": "5A",
+      "studentEmail": "vivaan@college.in",
+      "date": "2025-11-14",
+      "present": true
+    },
+    {
+      "teacherEmail": "toc_teacher@college.in",
+      "subject": "",
+      "className": "5A",
+      "studentEmail": "aarav@college.in",
+      "date": "2025-11-14",
+      "present": true
+    },
+    {
+      "teacherEmail": "toc_teacher@college.in",
+      "subject": "",
+      "className": "5A",
+      "studentEmail": "vivaan@college.in",
+      "date": "2025-11-14",
+      "present": true
+    },
+    {
+      "teacherEmail": "toc_teacher@college.in",
+      "subject": "",
+      "className": "5C",
+      "studentEmail": "arjun@college.in",
+      "date": "2025-11-14",
+      "present": true
+    },
+    {
+      "teacherEmail": "toc_teacher@college.in",
+      "subject": "",
+      "className": "5C",
+      "studentEmail": "priya@college.in",
+      "date": "2025-11-14",
+      "present": true
+    },
+    {
+      "teacherEmail": "toc_teacher@college.in",
+      "subject": "",
+      "className": "5A",
+      "studentEmail": "aarav@college.in",
+      "date": "2025-11-16",
+      "present": true
+    },
+    {
+      "teacherEmail": "toc_teacher@college.in",
+      "subject": "",
+      "className": "5A",
+      "studentEmail": "vivaan@college.in",
+      "date": "2025-11-16",
+      "present": true
+    },
+    {
+      "teacherEmail": "toc_teacher@college.in",
+      "subject": null,
+      "className": "5A",
+      "studentEmail": "aarav@college.in",
+      "date": "2025-11-16",
+      "present": true
+    },
+    {
+      "teacherEmail": "toc_teacher@college.in",
+      "subject": null,
+      "className": "5A",
+      "studentEmail": "vivaan@college.in",
+      "date": "2025-11-16",
+      "present": true
+    },
+    {
+      "teacherEmail": "toc_teacher@college.in",
+      "subject": null,
+      "className": "5A",
+      "studentEmail": "aarav@college.in",
+      "date": "2025-11-16",
+      "present": true
+    },
+    {
+      "teacherEmail": "toc_teacher@college.in",
+      "subject": null,
+      "className": "5A",
+      "studentEmail": "vivaan@college.in",
+      "date": "2025-11-16",
+      "present": true
+    },
+    {
+      "teacherEmail": "cn_teacher@college.in",
+      "subject": null,
+      "className": "5A",
+      "studentEmail": "aarav@college.in",
+      "date": "2025-11-16",
+      "present": true
+    },
+    {
+      "teacherEmail": "cn_teacher@college.in",
+      "subject": null,
+      "className": "5A",
+      "studentEmail": "vivaan@college.in",
+      "date": "2025-11-16",
+      "present": true
+    },
+    {
+      "teacherEmail": "cn_teacher@college.in",
+      "subject": null,
+      "className": "5A",
+      "studentEmail": "monish@college.in",
+      "date": "2025-11-16",
+      "present": true
+    },
+    {
+      "teacherEmail": "toc_teacher@college.in",
+      "subject": null,
+      "className": "5A",
+      "studentEmail": "aarav@college.in",
+      "date": "2025-11-17",
+      "present": true
+    },
+    {
+      "teacherEmail": "toc_teacher@college.in",
+      "subject": null,
+      "className": "5A",
+      "studentEmail": "vivaan@college.in",
+      "date": "2025-11-17",
+      "present": true
+    },
+    {
+      "teacherEmail": "toc_teacher@college.in",
+      "subject": null,
+      "className": "5A",
+      "studentEmail": "monish@college.in",
+      "date": "2025-11-17",
+      "present": false
+    },
+    {
+      "teacherEmail": "toc_teacher@college.in",
+      "subject": "Math",
+      "className": "5A",
+      "studentEmail": "aarav@college.in",
+      "date": "2025-12-12",
+      "present": true
+    },
+    {
+      "teacherEmail": "chanduchandan8343@gmail.com",
+      "subject": null,
+      "className": "5A",
+      "studentEmail": "aarav@college.in",
+      "date": "2025-12-12",
+      "present": true
+    },
+    {
+      "teacherEmail": "chanduchandan8343@gmail.com",
+      "subject": null,
+      "className": "5A",
+      "studentEmail": "vivaan@college.in",
+      "date": "2025-12-12",
+      "present": true
+    },
+    {
+      "teacherEmail": "chanduchandan8343@gmail.com",
+      "subject": null,
+      "className": "5A",
+      "studentEmail": "monish@college.in",
+      "date": "2025-12-12",
+      "present": true
+    },
+    {
+      "teacherEmail": "chanduchandan8343@gmail.com",
+      "subject": null,
+      "className": "5A",
+      "studentEmail": "admin@example.com",
+      "date": "2025-12-12",
+      "present": true
+    },
+    {
+      "teacherEmail": "chanduchandan8343@gmail.com",
+      "subject": null,
+      "className": "5A",
+      "studentEmail": "chanduchandan8343@gmail.com",
+      "date": "2025-12-12",
+      "present": false
+    },
+    {
+      "teacherEmail": "chanduchandan8343@gmail.com",
+      "subject": null,
+      "className": "5A",
+      "studentEmail": "aarav@college.in",
+      "date": "2025-12-10",
+      "present": true
+    },
+    {
+      "teacherEmail": "chanduchandan8343@gmail.com",
+      "subject": null,
+      "className": "5A",
+      "studentEmail": "vivaan@college.in",
+      "date": "2025-12-10",
+      "present": true
+    },
+    {
+      "teacherEmail": "chanduchandan8343@gmail.com",
+      "subject": null,
+      "className": "5A",
+      "studentEmail": "monish@college.in",
+      "date": "2025-12-10",
+      "present": true
+    },
+    {
+      "teacherEmail": "chanduchandan8343@gmail.com",
+      "subject": null,
+      "className": "5A",
+      "studentEmail": "admin@example.com",
+      "date": "2025-12-10",
+      "present": true
+    },
+    {
+      "teacherEmail": "chanduchandan8343@gmail.com",
+      "subject": null,
+      "className": "5A",
+      "studentEmail": "chanduchandan8343@gmail.com",
+      "date": "2025-12-10",
+      "present": true
+    },
+    {
+      "teacherEmail": "admin@college.in",
+      "className": "5A",
+      "studentEmail": "aarav@college.in",
+      "date": "2025-12-22",
+      "present": true
+    },
+    {
+      "teacherEmail": "admin@college.in",
+      "className": "5A",
+      "studentEmail": "vivaan@college.in",
+      "date": "2025-12-22",
+      "present": true
+    },
+    {
+      "teacherEmail": "admin@college.in",
+      "className": "5A",
+      "studentEmail": "monish@college.in",
+      "date": "2025-12-22",
+      "present": true
+    },
+    {
+      "teacherEmail": "admin@college.in",
+      "className": "5A",
+      "studentEmail": "admin@example.com",
+      "date": "2025-12-22",
+      "present": false
+    },
+    {
+      "teacherEmail": "admin@college.in",
+      "className": "5A",
+      "studentEmail": "chanduchandan8343@gmail.com",
+      "date": "2025-12-22",
+      "present": true
+    },
+    {
+      "teacherEmail": "admin@college.in",
+      "className": "5A",
+      "studentEmail": "aarav@college.in",
+      "date": "2025-12-23",
+      "present": true
+    },
+    {
+      "teacherEmail": "admin@college.in",
+      "className": "5A",
+      "studentEmail": "vivaan@college.in",
+      "date": "2025-12-23",
+      "present": true
+    },
+    {
+      "teacherEmail": "admin@college.in",
+      "className": "5A",
+      "studentEmail": "monish@college.in",
+      "date": "2025-12-23",
+      "present": true
+    },
+    {
+      "teacherEmail": "admin@college.in",
+      "className": "5A",
+      "studentEmail": "admin@example.com",
+      "date": "2025-12-23",
+      "present": true
+    },
+    {
+      "teacherEmail": "admin@college.in",
+      "className": "5A",
+      "studentEmail": "chanduchandan8343@gmail.com",
+      "date": "2025-12-23",
+      "present": false
+    },
+    {
+      "teacherEmail": "admin@college.in",
+      "className": "5A",
+      "studentEmail": "aarav@college.in",
+      "date": "2025-12-23",
+      "present": true
+    },
+    {
+      "teacherEmail": "admin@college.in",
+      "className": "5A",
+      "studentEmail": "vivaan@college.in",
+      "date": "2025-12-23",
+      "present": true
+    },
+    {
+      "teacherEmail": "admin@college.in",
+      "className": "5A",
+      "studentEmail": "monish@college.in",
+      "date": "2025-12-23",
+      "present": true
+    },
+    {
+      "teacherEmail": "admin@college.in",
+      "className": "5A",
+      "studentEmail": "admin@example.com",
+      "date": "2025-12-23",
+      "present": true
+    },
+    {
+      "teacherEmail": "admin@college.in",
+      "className": "5A",
+      "studentEmail": "chanduchandan8343@gmail.com",
+      "date": "2025-12-23",
+      "present": true
+    }
+  ]
+}
